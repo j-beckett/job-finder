@@ -1,0 +1,21 @@
+{
+  "name": "job-finder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds new remote React/TypeScript jobs every day and opens one short digest issue on GitHub.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dry-run": "tsx src/index.ts --dry-run",
+    "test": "tsx --test src/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
