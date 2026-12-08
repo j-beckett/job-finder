@@ -1,2 +1,6 @@
 node_modules/
 .env
+
+# Personal résumé data and tailored résumés: local only, never committed
+private/
+output/

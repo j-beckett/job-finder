@@ -102,6 +102,60 @@ The workflow runs every day at 15:00 UTC (7am Pacific in winter, 8am in summer;
 change `cron` in [.github/workflows/daily.yml](.github/workflows/daily.yml)).
 GitHub may run scheduled jobs a little late.
 
+## Tailoring your résumé to a job: `/tailor`
+
+Each job in the daily issue ends with a command like
+`/tailor https://...`. Paste it into Claude Code, opened in this folder, and
+it builds a résumé for that job. It only runs when you ask: no API key, and
+nothing extra on the daily run.
+
+**Tailor, don't rewrite.** Your bullet bank is the only source of résumé
+content. `/tailor` chooses which bullets go in and in what order, picks a
+summary and orders your skills, and the build script copies the bullet text
+from the bank. The script rejects anything that breaks the rules:
+
+- bullets that aren't in the bank
+- two wordings of the same work
+- the wrong number of bullets for a section
+- skills you haven't listed
+
+The one allowed edit is swapping a single term for the posting's wording when
+it means the same thing, such as "front end" to "frontend". Every swap is
+listed in the notes.
+
+For each job it writes `output/<company>-<role>/`:
+
+- `<company>-<role>.docx` and `.pdf`: your résumé, in your own layout
+- `notes.md`: what the posting asks for, which bullets were picked and why,
+  any swaps, and a **gap report** of requirements no bullet covers. Gaps are
+  never filled in for you; write a bullet yourself and add it to the bank.
+- `selection.json`: the choices, which you can edit and rebuild with
+  `npm run tailor:build -- output/<folder>/selection.json`
+
+### Setup
+
+Your résumé content stays on your computer: `private/` and `output/` are
+git-ignored, so none of it reaches this public repo.
+
+| File | What it is |
+|---|---|
+| `private/bullet-bank.md` | Every bullet, word for word, under `## section` headings, each with an `### id`, an optional `group:` (different wordings of the same work) and `tags:` |
+| `private/tailor-config.json` | Summary options, how many bullets each section takes, and your skills by category |
+| `private/template.docx` | Your résumé with placeholders, made by `npm run tailor:template -- "<your résumé.docx>"` |
+
+To add a bullet, add an entry to the bank:
+
+```md
+### wd-new-thing
+group: optional-group-name
+tags: react, testing
+text: The bullet exactly as it should appear
+```
+
+If you change your résumé's design in Word, run `npm run tailor:template`
+again on the new file. PDFs are made with Microsoft Word, so this part needs
+Windows with Word installed.
+
 ## Adding a company
 
 Open the company's careers page and look at where a job's **Apply** link
@@ -158,7 +212,10 @@ src/
   text.ts          HTML to text, term matching, salary parsing
   rss.ts           minimal RSS reader
 data/seen.json     jobs already sent (committed by the workflow)
+tailor/            /tailor: bank parsing, rule checks, Word template filling, PDF
+.claude/commands/tailor.md   the /tailor command's instructions
 ```
 
-No runtime dependencies: Node 22's built-in `fetch` does all the HTTP,
-including the one call that opens the issue.
+The daily run has no runtime dependencies: Node 22's built-in `fetch` does
+all the HTTP, including the one call that opens the issue. `/tailor` uses
+`jszip` to edit the Word file.

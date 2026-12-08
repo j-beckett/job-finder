@@ -10,11 +10,14 @@
   "scripts": {
     "start": "tsx src/index.ts",
     "dry-run": "tsx src/index.ts --dry-run",
-    "test": "tsx --test src/*.test.ts",
-    "typecheck": "tsc --noEmit"
+    "test": "tsx --test src/*.test.ts tailor/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "tailor:template": "tsx tailor/make-template.ts",
+    "tailor:build": "tsx tailor/build.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
+    "jszip": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }

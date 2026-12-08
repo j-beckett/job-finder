@@ -9,7 +9,7 @@ export function formatAsText(jobs: MatchedJob[]): string {
   return jobs
     .map((job, i) => {
       const via = job.via ? ` · via ${job.via}${job.viaUrl ? ` (${job.viaUrl})` : ""}` : "";
-      return [`${i + 1}. [${job.score}] ${job.title}`, `   ${details(job)}${via}`, `   ${job.url}`, `   (${job.reasons.join(", ")})`].join("\n");
+      return [`${i + 1}. [${job.score}] ${job.title}`, `   ${details(job)}${via}`, `   ${tailorCommand(job)}`, `   (${job.reasons.join(", ")})`].join("\n");
     })
     .join("\n\n");
 }
@@ -18,11 +18,19 @@ function escapeMarkdown(text: string): string {
   return text.replace(/([\\[\]*_~`|<>#])/g, "\\$1");
 }
 
-/** A checklist, so you can tick jobs off as you apply. "via X" links back where a source's terms ask for it. */
+/** The Claude Code command that tailors your résumé to this job (see .claude/commands/tailor.md). */
+export function tailorCommand(job: MatchedJob): string {
+  return `/tailor ${job.url}`;
+}
+
+/**
+ * A checklist, so you can tick jobs off as you apply. "via X" links back where
+ * a source's terms ask for it. Each job ends with its /tailor command to copy.
+ */
 export function formatAsMarkdown(jobs: MatchedJob[], rollingOver: number): string {
   const items = jobs.map((job) => {
     const via = !job.via ? "" : job.viaUrl ? ` · via [${job.via}](${job.viaUrl})` : ` · via ${job.via}`;
-    return `- [ ] **[${escapeMarkdown(job.title)}](${job.url})**  \n  ${escapeMarkdown(details(job))}${via}`;
+    return `- [ ] **[${escapeMarkdown(job.title)}](${job.url})**  \n  ${escapeMarkdown(details(job))}${via}  \n  \`${tailorCommand(job)}\``;
   });
   const more = rollingOver > 0 ? `\n\n${rollingOver} more matches will come in tomorrow's digest.` : "";
   return items.join("\n") + more;
