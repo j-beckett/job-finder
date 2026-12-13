@@ -151,6 +151,18 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
   },
+  "himalayas:https://himalayas.app/companies/juakali/jobs/senior-devop-s-engineer": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "himalayas:https://himalayas.app/companies/later/jobs/senior-engineer-product": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "himalayas:https://himalayas.app/companies/lateral-group/jobs/senior-frontend-engineer-north-america": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
   "himalayas:https://himalayas.app/companies/loam-bio/jobs/senior-product-engineer": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
@@ -211,6 +223,10 @@
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-11"
   },
+  "himalayas:https://himalayas.app/companies/okta/jobs/senior-software-engineer-core-service-interfaces": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
   "himalayas:https://himalayas.app/companies/oneocean/jobs/senior-software-developer-5462839708": {
     "firstSeen": "2026-12-12",
     "lastSeen": "2026-12-12"
@@ -230,6 +246,10 @@
   "himalayas:https://himalayas.app/companies/prometheum/jobs/software-engineer-2-full-stack": {
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-10"
+  },
+  "himalayas:https://himalayas.app/companies/push-operations/jobs/full-stack-software-engineer-platform": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
   },
   "himalayas:https://himalayas.app/companies/shakepay/jobs/senior-software-engineer": {
     "firstSeen": "2026-12-11",
@@ -283,9 +303,17 @@
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
+  "himalayas:https://himalayas.app/companies/thoughtexchange/jobs/software-developer": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
   "himalayas:https://himalayas.app/companies/userflow/jobs/senior-full-stack-engineer": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
+  },
+  "himalayas:https://himalayas.app/companies/wagepoint/jobs/senior-software-development-engineer": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
   },
   "himalayas:https://himalayas.app/companies/walnut-insurance/jobs/full-stack-engineer-product-experience": {
     "firstSeen": "2026-12-08",
@@ -375,6 +403,14 @@
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-11"
   },
+  "workingnomads:https://www.workingnomads.com/job/go/2086605/": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "workingnomads:https://www.workingnomads.com/job/go/2086684/": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/3y-health-ai-product-engineer": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
@@ -459,6 +495,10 @@
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
+  "wwr:https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
   "wwr:https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
@@ -474,6 +514,10 @@
   "wwr:https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
   },
   "wwr:https://weworkremotely.com/remote-jobs/fluent-llc-senior-mlops-engineer-adtech": {
     "firstSeen": "2026-12-12",
@@ -558,6 +602,10 @@
   "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1": {
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
   },
   "wwr:https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer": {
     "firstSeen": "2026-12-08",
