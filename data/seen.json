@@ -1,59 +1,63 @@
 {
   "ashby:3ab0b926-c9b5-4197-aff2-88d5bf009e13": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "ashby:4eb14408-51e6-4c58-812a-3782d5c0b045": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "ashby:5f51771e-339f-49f9-8da2-e3c7179c7bad": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
+  },
+  "ashby:620bcab3-787c-4ffe-bd37-5d45e209925e": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   "ashby:6b314e83-6617-49fc-8c73-021ebae9a757": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "ashby:6ddcfe47-6cce-469b-ba6d-4f0e83440c9d": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "ashby:9073c0cd-2545-473a-b2ac-63e4615c69b5": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "ashby:da282b12-4c4a-4eb1-b983-58543ed58ec5": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "ashby:e569b7f7-fa8f-4139-86f6-4f52b456882d": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "greenhouse:2169848": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "greenhouse:3003389": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "greenhouse:3159992": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "greenhouse:5150422": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "greenhouse:8698330002": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "greenhouse:8922249002": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/acumen-fund-inc/jobs/ai-product-engineer-acumen-academy-12-month-contract": {
     "firstSeen": "2026-12-08",
@@ -75,6 +79,10 @@
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
+  "himalayas:https://himalayas.app/companies/betr/jobs/frontend-engineer-mobile": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
   "himalayas:https://himalayas.app/companies/beyondtrust/jobs/front-end-engineer-ux-ui": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
@@ -86,6 +94,10 @@
   "himalayas:https://himalayas.app/companies/clera/jobs/senior-front-end-engineer": {
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-14"
+  },
+  "himalayas:https://himalayas.app/companies/coderio-co/jobs/senior-full-stack-developer-con-experiencia-en-node-js-y-react-js-remoto-lata": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/cority/jobs/sr-ui-engineer": {
     "firstSeen": "2026-12-10",
@@ -129,11 +141,15 @@
   },
   "himalayas:https://himalayas.app/companies/doximity/jobs/senior-software-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/evercommerce/jobs/everpro-senior-software-engineer-remote-canada": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
+  },
+  "himalayas:https://himalayas.app/companies/evercommerce/jobs/everpro-senior-web-engineer-5318580684": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/gaiia/jobs/senior-full-stack-software-developer-ai-customer-support-voice": {
     "firstSeen": "2026-12-11",
@@ -153,7 +169,7 @@
   },
   "himalayas:https://himalayas.app/companies/insurity/jobs/developer-i-developpeur-i": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/intersog/jobs/ai-product-engineer": {
     "firstSeen": "2026-12-09",
@@ -189,11 +205,11 @@
   },
   "himalayas:https://himalayas.app/companies/mercor/jobs/frontend-developer-fully-remote-upto-85-hr": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/mercor/jobs/frontend-engineer-ai-coding-expert": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209": {
     "firstSeen": "2026-12-12",
@@ -221,7 +237,7 @@
   },
   "himalayas:https://himalayas.app/companies/miratech/jobs/full-stack-java-engineer-cx-domain": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global": {
     "firstSeen": "2026-12-10",
@@ -249,11 +265,15 @@
   },
   "himalayas:https://himalayas.app/companies/partyhat/jobs/senior-frontend-engineer-2851658395": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/power-digital-marketing/jobs/senior-data-product-engineer-2598926803": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
+  },
+  "himalayas:https://himalayas.app/companies/priority/jobs/software-engineer-pca": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/prometheum/jobs/software-engineer-2-full-stack": {
     "firstSeen": "2026-12-10",
@@ -267,13 +287,17 @@
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-11"
   },
+  "himalayas:https://himalayas.app/companies/sharegate/jobs/developpeur-euse-frontend-senior-react-sharegate": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
   "himalayas:https://himalayas.app/companies/smile-digital-health/jobs/senior-full-stack-developer-remote-canada": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/sps-commerce/jobs/senior-software-engineer": {
     "firstSeen": "2026-12-12",
@@ -283,13 +307,17 @@
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-11"
   },
+  "himalayas:https://himalayas.app/companies/superq-quantum/jobs/app-developer-remote-canada": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
   "himalayas:https://himalayas.app/companies/tailscale/jobs/gtm-engineer-9817746184": {
     "firstSeen": "2026-12-12",
     "lastSeen": "2026-12-12"
   },
   "himalayas:https://himalayas.app/companies/talenttekpro/jobs/full-stack-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/tensorpass/jobs/partner-engineer-certified-integrators": {
     "firstSeen": "2026-12-10",
@@ -313,7 +341,7 @@
   },
   "himalayas:https://himalayas.app/companies/thirdbridge/jobs/developpeur-developpeuse-full-stack-senior": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/thoughtexchange/jobs/software-developer": {
     "firstSeen": "2026-12-13",
@@ -329,11 +357,15 @@
   },
   "himalayas:https://himalayas.app/companies/walnut-insurance/jobs/full-stack-engineer-product-experience": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
+  },
+  "himalayas:https://himalayas.app/companies/workleap/jobs/developpeur-euse-frontend-senior-react-sharegate": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/workleap/jobs/senior-frontend-developer-react-sharegate": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "himalayas:https://himalayas.app/companies/xmentium/jobs/full-stack-developer": {
     "firstSeen": "2026-12-08",
@@ -343,41 +375,49 @@
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
+  "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-global-remote-contract": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
   "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
+  "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241": {
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
   "hn:50716993": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50718897": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50726835": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50728350": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50746187": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50756603": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50779805": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50798280": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "hn:50807781": {
     "firstSeen": "2026-12-09",
@@ -425,15 +465,15 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/3y-health-ai-product-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/airbnb-systems-engineer-tech-foundations-jira-cloud": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer": {
     "firstSeen": "2026-12-10",
@@ -445,23 +485,23 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/carrot-software-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer": {
     "firstSeen": "2026-12-08",
@@ -469,15 +509,15 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability": {
     "firstSeen": "2026-12-10",
@@ -485,11 +525,11 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability": {
     "firstSeen": "2026-12-08",
@@ -497,15 +537,15 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/coderio-sr-aws-cloud-integration-engineer-remote": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde": {
     "firstSeen": "2026-12-13",
@@ -525,7 +565,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/descript-software-engineer-product": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer": {
     "firstSeen": "2026-12-14",
@@ -545,11 +585,11 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault": {
     "firstSeen": "2026-12-08",
@@ -561,11 +601,11 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems": {
     "firstSeen": "2026-12-08",
@@ -573,7 +613,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards": {
     "firstSeen": "2026-12-08",
@@ -597,23 +637,23 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative": {
     "firstSeen": "2026-12-08",
@@ -621,7 +661,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1": {
     "firstSeen": "2026-12-13",
@@ -633,23 +673,23 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/ritual-frontend-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/ritual-growth-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/ritual-validator-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/salesloft-senior-it-systems-engineer": {
     "firstSeen": "2026-12-08",
@@ -657,27 +697,27 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/snowflake-solution-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/tailscale-billing-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer": {
     "firstSeen": "2026-12-10",
@@ -693,7 +733,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform": {
     "firstSeen": "2026-12-11",
@@ -701,14 +741,14 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/viamo-senior-full-stack-engineer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   },
   "wwr:https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-15"
   }
 }
