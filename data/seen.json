@@ -105,7 +105,7 @@
   },
   "himalayas:https://himalayas.app/companies/cority/jobs/sr-ui-engineer": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/3d-graphics-engineer": {
     "firstSeen": "2026-12-11",
@@ -158,6 +158,10 @@
   "himalayas:https://himalayas.app/companies/evercommerce/jobs/senior-software-engineer-lifecycle-growth": {
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16"
+  },
+  "himalayas:https://himalayas.app/companies/fleetio/jobs/senior-analytics-engineer-gtm": {
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/fleetio/jobs/senior-product-engineer-parts": {
     "firstSeen": "2026-12-16",
@@ -257,11 +261,11 @@
   },
   "himalayas:https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/noctyra/jobs/product-engineer": {
     "firstSeen": "2026-12-11",
@@ -282,6 +286,10 @@
   "himalayas:https://himalayas.app/companies/partyhat/jobs/senior-frontend-engineer-2851658395": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-15"
+  },
+  "himalayas:https://himalayas.app/companies/polargrid/jobs/senior-product-engineer": {
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/postscript/jobs/senior-fullstack-engineer-growth-ai": {
     "firstSeen": "2026-12-16",
@@ -341,7 +349,7 @@
   },
   "himalayas:https://himalayas.app/companies/tensorpass/jobs/partner-engineer-certified-integrators": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/tensorpass/jobs/platform-engineer": {
     "firstSeen": "2026-12-10",
@@ -353,7 +361,7 @@
   },
   "himalayas:https://himalayas.app/companies/tensorpass/jobs/sdk-engineer": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/thehivecareers/jobs/software-engineer-6219273850": {
     "firstSeen": "2026-12-08",
@@ -366,6 +374,10 @@
   "himalayas:https://himalayas.app/companies/thoughtexchange/jobs/software-developer": {
     "firstSeen": "2026-12-13",
     "lastSeen": "2026-12-13"
+  },
+  "himalayas:https://himalayas.app/companies/trimble/jobs/senior-ui-ux-engineer": {
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/userflow/jobs/senior-full-stack-engineer": {
     "firstSeen": "2026-12-08",
@@ -389,7 +401,7 @@
   },
   "himalayas:https://himalayas.app/companies/xmentium/jobs/full-stack-developer": {
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-17"
   },
   "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": {
     "firstSeen": "2026-12-08",
@@ -454,6 +466,10 @@
   "hn:50904448": {
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16"
+  },
+  "hn:50905278": {
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   "remoteok:1138623": {
     "firstSeen": "2026-12-08",
@@ -545,7 +561,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada": {
     "firstSeen": "2026-12-08",
@@ -653,7 +669,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/mercury-software-engineer-product": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "wwr:https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets": {
     "firstSeen": "2026-12-08",
@@ -745,7 +761,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer": {
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-17"
   },
   "wwr:https://weworkremotely.com/remote-jobs/tebra-senior-analytics-engineer": {
     "firstSeen": "2026-12-08",
