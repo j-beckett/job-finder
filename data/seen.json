@@ -109,11 +109,11 @@
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/3d-graphics-engineer": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/game-developer": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/game-software-engineer": {
     "firstSeen": "2026-12-12",
@@ -121,15 +121,15 @@
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/graphics-software-engineer": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/nuclear-engineer": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/process-design-engineer": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/reactor-engineer": {
     "firstSeen": "2026-12-12",
@@ -173,7 +173,7 @@
   },
   "himalayas:https://himalayas.app/companies/gaiia/jobs/senior-full-stack-software-developer-ai-customer-support-voice": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "himalayas:https://himalayas.app/companies/gitlab-com/jobs/fullstack-engineer-typescript-ai-engineering-duo-client-sdk": {
     "firstSeen": "2026-12-10",
@@ -333,7 +333,7 @@
   },
   "himalayas:https://himalayas.app/companies/stability-ai/jobs/senior-full-stack-engineer-visual-research-product": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "himalayas:https://himalayas.app/companies/superq-quantum/jobs/app-developer-remote-canada": {
     "firstSeen": "2026-12-15",
@@ -457,7 +457,7 @@
   },
   "hn:50841946": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "hn:50862074": {
     "firstSeen": "2026-12-12",
@@ -479,6 +479,14 @@
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
+  "remoteok:1139081": {
+    "firstSeen": "2026-12-18",
+    "lastSeen": "2026-12-18"
+  },
+  "remoteok:1139086": {
+    "firstSeen": "2026-12-18",
+    "lastSeen": "2026-12-18"
+  },
   "workingnomads:https://www.workingnomads.com/job/go/2007924/": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
@@ -493,7 +501,7 @@
   },
   "workingnomads:https://www.workingnomads.com/job/go/2086569/": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "workingnomads:https://www.workingnomads.com/job/go/2086605/": {
     "firstSeen": "2026-12-13",
@@ -777,7 +785,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform": {
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-18"
   },
   "wwr:https://weworkremotely.com/remote-jobs/viamo-senior-full-stack-engineer": {
     "firstSeen": "2026-12-08",
