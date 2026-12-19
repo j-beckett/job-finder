@@ -117,7 +117,7 @@
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/game-software-engineer": {
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/graphics-software-engineer": {
     "firstSeen": "2026-12-11",
@@ -133,11 +133,11 @@
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/reactor-engineer": {
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/dataannotation/jobs/reactor-physics-engineer": {
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/doc-clik/jobs/full-stack-developer-full-time-preferred-or-part-time": {
     "firstSeen": "2026-12-11",
@@ -186,6 +186,10 @@
   "himalayas:https://himalayas.app/companies/handshake/jobs/semiconductor-chip-design-engineer-canada": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
+  },
+  "himalayas:https://himalayas.app/companies/helm-operations/jobs/software-developer-1809887393": {
+    "firstSeen": "2026-12-19",
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/insurity/jobs/developer-i-developpeur-i": {
     "firstSeen": "2026-12-08",
@@ -329,7 +333,7 @@
   },
   "himalayas:https://himalayas.app/companies/sps-commerce/jobs/senior-software-engineer": {
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/stability-ai/jobs/senior-full-stack-engineer-visual-research-product": {
     "firstSeen": "2026-12-11",
@@ -341,7 +345,7 @@
   },
   "himalayas:https://himalayas.app/companies/tailscale/jobs/gtm-engineer-9817746184": {
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/talenttekpro/jobs/full-stack-engineer": {
     "firstSeen": "2026-12-08",
@@ -362,6 +366,10 @@
   "himalayas:https://himalayas.app/companies/tensorpass/jobs/sdk-engineer": {
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-17"
+  },
+  "himalayas:https://himalayas.app/companies/tenstorrent/jobs/engineer-product": {
+    "firstSeen": "2026-12-19",
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/thehivecareers/jobs/software-engineer-6219273850": {
     "firstSeen": "2026-12-08",
@@ -390,6 +398,10 @@
   "himalayas:https://himalayas.app/companies/walnut-insurance/jobs/full-stack-engineer-product-experience": {
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-15"
+  },
+  "himalayas:https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript": {
+    "firstSeen": "2026-12-19",
+    "lastSeen": "2026-12-19"
   },
   "himalayas:https://himalayas.app/companies/workleap/jobs/developpeur-euse-frontend-senior-react-sharegate": {
     "firstSeen": "2026-12-15",
@@ -486,6 +498,10 @@
   "remoteok:1139086": {
     "firstSeen": "2026-12-18",
     "lastSeen": "2026-12-18"
+  },
+  "remoteok:1139236": {
+    "firstSeen": "2026-12-19",
+    "lastSeen": "2026-12-19"
   },
   "workingnomads:https://www.workingnomads.com/job/go/2007924/": {
     "firstSeen": "2026-12-08",
@@ -629,7 +645,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/fluent-llc-senior-mlops-engineer-adtech": {
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-19"
   },
   "wwr:https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer": {
     "firstSeen": "2026-12-08",
