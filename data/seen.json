@@ -159,6 +159,10 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16"
   },
+  "himalayas:https://himalayas.app/companies/face-to-face-games/jobs/developpeur-full-stack-senior-senior-full-stack-developer": {
+    "firstSeen": "2026-12-20",
+    "lastSeen": "2026-12-20"
+  },
   "himalayas:https://himalayas.app/companies/fleetio/jobs/senior-analytics-engineer-gtm": {
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-17"
@@ -174,6 +178,10 @@
   "himalayas:https://himalayas.app/companies/gaiia/jobs/senior-full-stack-software-developer-ai-customer-support-voice": {
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-18"
+  },
+  "himalayas:https://himalayas.app/companies/gauntlet-networks/jobs/software-engineer-early-career": {
+    "firstSeen": "2026-12-20",
+    "lastSeen": "2026-12-20"
   },
   "himalayas:https://himalayas.app/companies/gitlab-com/jobs/fullstack-engineer-typescript-ai-engineering-duo-client-sdk": {
     "firstSeen": "2026-12-10",
@@ -201,7 +209,7 @@
   },
   "himalayas:https://himalayas.app/companies/juakali/jobs/senior-devop-s-engineer": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "himalayas:https://himalayas.app/companies/later/jobs/senior-engineer-product": {
     "firstSeen": "2026-12-13",
@@ -277,7 +285,7 @@
   },
   "himalayas:https://himalayas.app/companies/okta/jobs/senior-software-engineer-core-service-interfaces": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "himalayas:https://himalayas.app/companies/oneocean/jobs/senior-software-developer-5462839708": {
     "firstSeen": "2026-12-12",
@@ -313,7 +321,7 @@
   },
   "himalayas:https://himalayas.app/companies/push-operations/jobs/full-stack-software-engineer-platform": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "himalayas:https://himalayas.app/companies/shakepay/jobs/senior-software-engineer": {
     "firstSeen": "2026-12-11",
@@ -386,6 +394,10 @@
   "himalayas:https://himalayas.app/companies/trimble/jobs/senior-ui-ux-engineer": {
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-17"
+  },
+  "himalayas:https://himalayas.app/companies/tulip-interfaces/jobs/senior-software-developer-ai-first-full-stack": {
+    "firstSeen": "2026-12-20",
+    "lastSeen": "2026-12-20"
   },
   "himalayas:https://himalayas.app/companies/userflow/jobs/senior-full-stack-engineer": {
     "firstSeen": "2026-12-08",
@@ -521,11 +533,11 @@
   },
   "workingnomads:https://www.workingnomads.com/job/go/2086605/": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "workingnomads:https://www.workingnomads.com/job/go/2086684/": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "wwr:https://weworkremotely.com/remote-jobs/3y-health-ai-product-engineer": {
     "firstSeen": "2026-12-08",
@@ -613,7 +625,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "wwr:https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde": {
     "firstSeen": "2026-12-14",
@@ -641,7 +653,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "wwr:https://weworkremotely.com/remote-jobs/fluent-llc-senior-mlops-engineer-adtech": {
     "firstSeen": "2026-12-12",
@@ -729,7 +741,7 @@
   },
   "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1": {
     "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-20"
   },
   "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience": {
     "firstSeen": "2026-12-14",
