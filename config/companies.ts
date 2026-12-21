@@ -1,7 +1,7 @@
 import type { Company } from "../src/types.js";
 
 /**
- * Company job boards checked every day.
+ * Company job boards checked on every run.
  *
  * To add a company, open its careers page and look at where a job's
  * "Apply" link goes:

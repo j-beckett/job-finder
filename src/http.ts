@@ -1,4 +1,4 @@
-const USER_AGENT = "job-finder/0.1 (personal daily job digest)";
+const USER_AGENT = "job-finder/0.1 (personal weekly job digest)";
 
 async function get(url: string, accept: string): Promise<Response> {
   const res = await fetch(url, {

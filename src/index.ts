@@ -46,11 +46,11 @@ async function main(): Promise<void> {
 
   if (dryRun) return; // don't remember anything we didn't actually send
 
-  // Jobs that didn't fit in today's digest stay unseen and roll over to
-  // tomorrow, except on the first run, which would otherwise drip-feed weeks
+  // Jobs that didn't fit in this digest stay unseen and roll over to
+  // the next one, except on the first run, which would otherwise drip-feed weeks
   // of old postings.
-  // lastSeen is refreshed weekly rather than daily, so the bot doesn't commit
-  // seen.json every day just to bump dates.
+  // lastSeen is refreshed at most weekly, so extra manual runs don't commit
+  // seen.json just to bump dates.
   const today = new Date().toISOString().slice(0, 10);
   const weekAgo = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
   for (const job of matches) {

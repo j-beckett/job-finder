@@ -1,23 +1,29 @@
 # job-finder
 
 A small TypeScript tool that looks for new remote React/TypeScript jobs every
-morning and opens one short digest as a GitHub issue in this repo, which
+Monday and opens one short digest as a GitHub issue in this repo, which
 GitHub then emails to you. It runs free on GitHub Actions, needs no accounts
 or secrets, remembers what it has already sent, and only uses official APIs,
-public JSON endpoints and RSS feeds. It finds jobs; applying stays manual.
+public JSON endpoints and RSS feeds. It finds jobs and
+prepares applications; you always press submit yourself.
 
 ```
 5 new remote jobs · Dec 8, 2026
 
-- [ ] Senior Frontend Engineer - Design Systems
-      Mercury · Canada OK · $200,700 — $250,900 USD · via We Work Remotely
-- [ ] Senior Frontend Developer (React)
-      Workleap · Canada OK · $125k–160k CAD/yr · via Himalayas
+- Senior Frontend Engineer - Design Systems
+  Mercury · Canada OK · $200,700 — $250,900 USD · via We Work Remotely
+  [ ] Interested
+  [ ] Quick apply
+- Senior Frontend Developer (React)
+  Workleap · Canada OK · $125k–160k CAD/yr · via Himalayas
+  [ ] Interested
+  [ ] Quick apply
 ...
 ```
 
-Each title links to the job. Tick jobs off as you apply, and close the issue
-when you're done with it.
+Each title links to the job. Tick a box to queue the job for
+[`/apply`](#preparing-applications-apply), and close the issue when you're done
+with it.
 
 ## How it works
 
@@ -44,7 +50,7 @@ sources ──> normalise ──> filter + score ──> drop already-seen ─�
    Canada OK jobs and jobs that list a salary get a small boost.
 5. **Send** the top 15 new jobs as one GitHub issue, which mentions you so
    GitHub is sure to notify you. If there's nothing new, no issue is opened.
-   Jobs that don't fit roll over to the next day.
+   Jobs that don't fit roll over to the next digest.
 6. **Remember** sent jobs in `data/seen.json`, which the workflow commits
    back to the repo. Entries for jobs that are no longer listed are forgotten
    after 30 days.
@@ -77,7 +83,7 @@ their own careers pages, and CloudLinux uses Workable.
 ## Setup
 
 1. Create an empty repo on GitHub (no README) and push this one to it.
-2. Actions tab → **Daily job digest** → **Run workflow** to test it.
+2. Actions tab → **Weekly job digest** → **Run workflow** to test it.
 
 That's all. The workflow uses the token GitHub gives every run, so there are
 no secrets to add. The digest appears in the **Issues** tab, and GitHub emails
@@ -98,16 +104,16 @@ npm test
 
 Locally it always runs as a dry run, because there's no GitHub token.
 
-The workflow runs every day at 15:00 UTC (7am Pacific in winter, 8am in summer;
-change `cron` in [.github/workflows/daily.yml](.github/workflows/daily.yml)).
+The workflow runs every Monday at 15:00 UTC (7am Pacific in winter, 8am in summer;
+change `cron` in [.github/workflows/digest.yml](.github/workflows/digest.yml)).
 GitHub may run scheduled jobs a little late.
 
 ## Tailoring your résumé to a job: `/tailor`
 
-Each job in the daily issue ends with a command like
+Each job in the digest issue has a command like
 `/tailor https://...`. Paste it into Claude Code, opened in this folder, and
 it builds a résumé for that job. It only runs when you ask: no API key, and
-nothing extra on the daily run.
+nothing extra on the scheduled run.
 
 **Tailor, don't rewrite.** Your bullet bank is the only source of résumé
 content. `/tailor` chooses which bullets go in and in what order, picks a
@@ -155,6 +161,26 @@ text: The bullet exactly as it should appear
 If you change your résumé's design in Word, run `npm run tailor:template`
 again on the new file. PDFs are made with Microsoft Word, so this part needs
 Windows with Word installed.
+
+## Preparing applications: `/apply`
+
+Tick a box under a job in the digest issue, then run `/apply` in Claude Code:
+
+- **Quick apply:** builds the tailored résumé and an application packet with no
+  questions asked.
+- **Interested:** does the same, then stops so you can review the bullets, gaps
+  and cover note before moving on. If both boxes are ticked, this one wins.
+
+The packet is `output/<company>-<role>/packet.md`: the apply link, answers to
+common form questions, and a short cover note based only on your résumé.
+`/apply` never submits anything. You check the form and press submit.
+
+Your standard answers live in `private/apply-answers.md` (local only). Anything
+left as `TODO` there is marked for you to answer, never guessed.
+
+`npm run apply:queue` prints the queue. It reads every open digest issue and
+skips jobs that already have a packet; delete the packet to queue one again.
+Ticks are visible to anyone who can see the repo.
 
 ## Adding a company
 
@@ -204,18 +230,20 @@ config/
   companies.ts     company boards to check
   matching.ts      keywords, weights, filters
 src/
-  index.ts         the daily run: fetch, match, send, remember
+  index.ts         the scheduled run: fetch, match, send, remember
   sources/         one file per source, each returning Job[]
   match.ts         filtering, location labels, scoring
   digest.ts        text and Markdown formatting, opening the issue
+  queue.ts         reads ticked jobs back from the issues, for /apply
   seen.ts          data/seen.json
   text.ts          HTML to text, term matching, salary parsing
   rss.ts           minimal RSS reader
 data/seen.json     jobs already sent (committed by the workflow)
 tailor/            /tailor: bank parsing, rule checks, Word template filling, PDF
 .claude/commands/tailor.md   the /tailor command's instructions
+.claude/commands/apply.md    the /apply command's instructions
 ```
 
-The daily run has no runtime dependencies: Node 22's built-in `fetch` does
+The scheduled run has no runtime dependencies: Node 22's built-in `fetch` does
 all the HTTP, including the one call that opens the issue. `/tailor` uses
 `jszip` to edit the Word file.

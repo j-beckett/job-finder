@@ -2,7 +2,7 @@
   "name": "job-finder",
   "version": "0.1.0",
   "private": true,
-  "description": "Finds new remote React/TypeScript jobs every day and opens one short digest issue on GitHub.",
+  "description": "Finds new remote React/TypeScript jobs every week and opens one short digest issue on GitHub.",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -12,6 +12,7 @@
     "dry-run": "tsx src/index.ts --dry-run",
     "test": "tsx --test src/*.test.ts tailor/*.test.ts",
     "typecheck": "tsc --noEmit",
+    "apply:queue": "tsx src/queue.ts",
     "tailor:template": "tsx tailor/make-template.ts",
     "tailor:build": "tsx tailor/build.ts"
   },

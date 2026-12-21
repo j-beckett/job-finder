@@ -1,5 +1,9 @@
 import type { MatchedJob } from "./types.js";
 
+/** Checkbox labels under each job in the issue. */
+export const INTERESTED = "Interested";
+export const QUICK_APPLY = "Quick apply";
+
 function details(job: MatchedJob): string {
   return [job.company, job.label, job.salary].filter(Boolean).join(" · ");
 }
@@ -24,15 +28,16 @@ export function tailorCommand(job: MatchedJob): string {
 }
 
 /**
- * A checklist, so you can tick jobs off as you apply. "via X" links back where
- * a source's terms ask for it. Each job ends with its /tailor command to copy.
+ * Each job has two checkboxes that queue it for /apply (src/queue.ts reads them
+ * back, so keep the two in step). "via X" links back where a source's terms ask
+ * for it.
  */
 export function formatAsMarkdown(jobs: MatchedJob[], rollingOver: number): string {
   const items = jobs.map((job) => {
     const via = !job.via ? "" : job.viaUrl ? ` · via [${job.via}](${job.viaUrl})` : ` · via ${job.via}`;
-    return `- [ ] **[${escapeMarkdown(job.title)}](${job.url})**  \n  ${escapeMarkdown(details(job))}${via}  \n  \`${tailorCommand(job)}\``;
+    return `- **[${escapeMarkdown(job.title)}](${job.url})**  \n  ${escapeMarkdown(details(job))}${via}  \n  \`${tailorCommand(job)}\`\n  - [ ] ${INTERESTED}\n  - [ ] ${QUICK_APPLY}`;
   });
-  const more = rollingOver > 0 ? `\n\n${rollingOver} more matches will come in tomorrow's digest.` : "";
+  const more = rollingOver > 0 ? `\n\n${rollingOver} more matches are waiting for next week's digest.` : "";
   return items.join("\n") + more;
 }
 
@@ -49,7 +54,7 @@ export interface GitHubSettings {
   owner: string;
 }
 
-/** Opens one issue in this repo with today's digest. GitHub then emails/notifies you about it. */
+/** Opens one issue in this repo with this week's digest. GitHub then emails/notifies you about it. */
 export async function createIssue(settings: GitHubSettings, jobs: MatchedJob[], rollingOver: number): Promise<string> {
   const res = await fetch(`https://api.github.com/repos/${settings.repository}/issues`, {
     method: "POST",

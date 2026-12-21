@@ -1,13 +1,13 @@
-name: Daily job digest
+name: Weekly job digest
 
 on:
   schedule:
-    - cron: "0 15 * * *" # 15:00 UTC = 7am Pacific in winter, 8am in summer
+    - cron: "0 15 * * 1" # Mondays, 15:00 UTC = 7am Pacific in winter, 8am in summer
   workflow_dispatch: # lets you run it by hand from the Actions tab
 
 permissions:
   contents: write # to commit data/seen.json
-  issues: write # to open the daily digest issue
+  issues: write # to open the digest issue
 
 concurrency:
   group: job-digest
